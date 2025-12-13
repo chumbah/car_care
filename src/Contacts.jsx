@@ -57,8 +57,8 @@ export default function Contacts() {
         <div className="contact-info">
           <h3>Contact Info</h3>
           <p>📍 Nairobi, Kenya</p>
-          <p>📞 +254 712 345678</p>
-          <p>📧 support@carwashpro.com</p>
+          <p>📞 +254 741 427584</p>
+          <p>📧 aleckipchumba@gmail.com</p>
         </div>
       </div>
     </div>
