@@ -1,7 +1,20 @@
+import {UseState} from "react";
+import React from "react";
+
 export default function Contents (props) {
-    function bookAlert() {
-        alert("Redirecting to booking for" +" " + props.title )
-    }
+
+    const handleClick =() => {
+    
+        const [counter, setCounter] = React.useState(0);
+          const addToCart = () => setCounter(counter + 1);
+          const removeFromCart = () => setCounter(counter - 1);
+          const resetCart = () => setCounter(0);
+    
+          return (
+            <div className="count">{counter}
+            </div>)}
+        //alert("Redirecting to booking for" +" " + props.title )
+
         return (            
              
             <article className="contact-card">
@@ -18,9 +31,10 @@ export default function Contents (props) {
             <div className="info-group">
                 <p>{"KSH" +" "+ props.price}</p>
             </div>
-            <div className="info-group" onClick={bookAlert}>
+            <div className="info-group" onClick={handleClick}>
                 <button className="book-btn">Book Now</button>
             </div>
+            <div className="count">{counter}</div>
         </article>
 
         )
