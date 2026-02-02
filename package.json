@@ -11,6 +11,7 @@
   },
   "dependencies": {
     "dotenv": "^17.2.3",
+    "filesystem": "^1.0.1",
     "fs": "^0.0.1-security",
     "nodemon": "^3.1.11",
     "react": "^19.2.0",
